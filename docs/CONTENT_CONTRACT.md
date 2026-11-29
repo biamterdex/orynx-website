@@ -116,7 +116,8 @@ If an article has no sources, use a single `<li>` that says so (`No external sou
 
 - One card per language (the Arabic card carries Arabic text). Keep text away from the outer 60 px; social sites crop.
 - Style: the site's look: sand background `#FAF7F2`, ink `#1C1E24`, terracotta `#B84A22`, gold `#C28E2B`,
-  the Orynx emblem, `orynxrobotics.com`. The sample cards in `/assets/cards/2026/11/` show the layout.
+  the Orynx emblem, `orynxrobotics.com`. The Open Graph images in `/assets/og/` show the layout, and
+  `tools/make_card.py` produces cards in this style.
 
 ## 7. Updating `index.json`
 
@@ -195,13 +196,7 @@ Insert them before `</urlset>`. Also set `<lastmod>` of `/insights/` and `/ar/in
 - The commit contains: both HTML pages, both cards (plus any body images), both `index.json` files, `sitemap.xml`.
 - GitHub Pages deploys `main` automatically. Pushing is publishing.
 
-## 11. Before launch: remove the sample
+## 11. The template sample
 
-The template sample must be removed before the site goes live:
-
-- `/insights/sample-what-is-the-so-101-robot-arm.html`
-- `/ar/insights/sample-what-is-the-so-101-robot-arm.html`
-- `/assets/cards/2026/11/sample-what-is-the-so-101-robot-arm.en.jpg` and `.ar.jpg`
-- its entry in `/insights/index.json` and `/ar/insights/index.json` (leave `"articles": []` if nothing else is published)
-
-The sample pages are `noindex` and not in the sitemap. `tools/check_site.py` warns while the sample is still listed.
+A sample article (`sample-what-is-the-so-101-robot-arm`) was used to check the templates and was removed before
+launch on 29 November 2026. `tools/check_site.py` warns if an index entry has `"sample": true`.
