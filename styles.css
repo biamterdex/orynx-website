@@ -3,6 +3,24 @@
    Theme: Bright Desert / Light Modern Industrial
    ========================================================================== */
 
+/* Latin fonts: self-hosted variable fonts (SIL OFL, see /assets/fonts/). No requests to Google. */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url('/assets/fonts/inter-latin-var.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/assets/fonts/jetbrains-mono-latin-var.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
   /* Color Palette - Bright Desert Light Theme */
   --bg-dark: #FAF7F2;          /* Warm Desert Sand Off-White */
@@ -18,6 +36,7 @@
   --gold: #C28E2B;
   --gold-hover: #A6751E;
   --gold-dim: rgba(194, 142, 43, 0.12);
+  --gold-text: #A6751E;        /* gold for text on sand: WCAG AA for large text */
   
   /* Typography Colors */
   --text-primary: #1C1E24;     /* Dark Slate/Charcoal for crisp reading */
@@ -76,7 +95,7 @@ ul {
   padding: 6rem 0;
 }
 
-.text-gold { color: var(--gold); }
+.text-gold { color: var(--gold-text); }
 .text-white { color: var(--text-primary); }
 
 /* Buttons */
@@ -116,7 +135,8 @@ ul {
 }
 
 .btn-cta {
-  background: linear-gradient(135deg, var(--gold) 0%, var(--terracotta) 100%);
+  /* darker gold start keeps white text at WCAG AA (4.7:1) */
+  background: linear-gradient(135deg, #9A6B17 0%, var(--terracotta) 100%);
   color: #FFFFFF;
   font-weight: 700;
   padding: 0.65rem 1.35rem;
