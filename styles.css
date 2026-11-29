@@ -220,7 +220,7 @@ ul {
 .nav-menu {
   display: flex;
   align-items: center;
-  gap: 2rem;
+  gap: 1.75rem;
 }
 
 .nav-link {
@@ -422,12 +422,12 @@ ul {
 
 .business-pane {
   background-color: #FAF7F2;
-  border-left: 3px solid var(--gold);
+  border-inline-start: 3px solid var(--gold);
 }
 
 .tech-pane {
   background-color: #F5EFE6;
-  border-left: 3px solid var(--terracotta);
+  border-inline-start: 3px solid var(--terracotta);
 }
 
 .pane-badge {
@@ -443,7 +443,7 @@ ul {
 .tech-pane .pane-badge { color: var(--terracotta); }
 
 .view-pane ul {
-  padding-left: 1.2rem;
+  padding-inline-start: 1.2rem;
 }
 
 .view-pane li {
@@ -531,7 +531,7 @@ ul {
 }
 
 .pedigree-highlights .tech-pane {
-  border-left: 3px solid var(--gold);
+  border-inline-start: 3px solid var(--gold);
   background-color: #FAF7F2;
   padding: 1.5rem;
 }
@@ -569,7 +569,7 @@ ul {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   color: #8C92A4;
-  margin-left: auto;
+  margin-inline-start: auto;
 }
 
 .teleop-viewport {
@@ -776,7 +776,7 @@ ul {
 .whatsapp-float {
   position: fixed;
   bottom: 2rem;
-  right: 2rem;
+  inset-inline-end: 2rem;
   background-color: var(--terracotta);
   border: 1px solid var(--terracotta);
   width: 52px;
@@ -877,29 +877,35 @@ ul {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1080px) {
   .nav-menu {
     position: fixed;
     top: 80px;
     left: 0;
     width: 100%;
+    max-height: calc(100vh - 80px);
+    overflow-y: auto;
     background-color: #FAF7F2;
     flex-direction: column;
     padding: 2rem;
     gap: 1.5rem;
     border-bottom: 1px solid var(--border-color);
     transform: translateY(-150%);
+    visibility: hidden;
     transition: var(--transition);
   }
 
   .nav-menu.active {
     transform: translateY(0);
+    visibility: visible;
   }
 
   .nav-toggle {
     display: flex;
   }
+}
 
+@media (max-width: 768px) {
   .services-grid {
     grid-template-columns: 1fr;
   }
@@ -1006,3 +1012,153 @@ ul {
   /* Dark gradient vignette ensures white HUD text is easily readable on light video backgrounds */
   background: linear-gradient(180deg, rgba(13,14,18,0.65) 0%, rgba(13,14,18,0.2) 50%, rgba(13,14,18,0.85) 100%);
 }
+/* ==========================================================================
+   v2 SHARED LAYOUT: accessibility, language switcher, footer nav, Arabic/RTL
+   ========================================================================== */
+
+/* Arabic web font: IBM Plex Sans Arabic, self-hosted (SIL OFL, see /assets/fonts/OFL-IBM-Plex.txt).
+   Arabic subset only; Latin glyphs keep using Inter. */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/ibm-plex-sans-arabic-400.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/assets/fonts/ibm-plex-sans-arabic-600.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/assets/fonts/ibm-plex-sans-arabic-700.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FEFC;
+}
+
+:root {
+  --font-arabic: 'IBM Plex Sans Arabic', 'Inter', system-ui, sans-serif;
+}
+
+/* Skip link and keyboard focus */
+.skip-link {
+  position: absolute;
+  inset-inline-start: 1rem;
+  top: -100px;
+  z-index: 2000;
+  background: var(--text-primary);
+  color: #FFFFFF;
+  padding: 0.6rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+}
+.skip-link:focus { top: 1rem; }
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Header state on scroll (set by /js/site.js) */
+.navbar.scrolled {
+  background-color: rgba(250, 247, 242, 0.95);
+  border-bottom: 1px solid rgba(194, 142, 43, 0.2);
+}
+
+.nav-link[aria-current="page"] {
+  color: var(--terracotta);
+}
+
+.nav-toggle {
+  padding: 0.5rem;
+  margin-inline-end: -0.5rem;
+}
+
+/* Language switcher */
+.lang-switch {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  transition: var(--transition);
+}
+.lang-switch:hover {
+  border-color: var(--terracotta);
+  color: var(--terracotta);
+}
+.lang-switch:lang(ar) { font-family: var(--font-arabic); }
+.lang-switch:lang(en) { font-family: var(--font-main); }
+
+/* Footer: link columns and social links */
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+.footer-heading {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--terracotta);
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+.footer-list li { margin-bottom: 0.45rem; }
+.footer-list a {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.footer-list a:hover { color: var(--terracotta); }
+.footer-list svg { flex-shrink: 0; }
+.footer-links { flex-wrap: wrap; }
+
+/* ---------- Arabic / right-to-left ---------- */
+html[lang="ar"] body {
+  font-family: var(--font-arabic);
+  line-height: 1.85;
+}
+/* Arabic letters must join: never letter-space or uppercase-transform them */
+html[lang="ar"] .section-tag,
+html[lang="ar"] .showcase-tag,
+html[lang="ar"] .pane-badge,
+html[lang="ar"] .footer-heading,
+html[lang="ar"] .spec-label,
+html[lang="ar"] .badge-live {
+  font-family: var(--font-arabic);
+  letter-spacing: 0;
+  text-transform: none;
+}
+html[lang="ar"] .brand-text,
+html[lang="ar"] .tech-badge,
+html[lang="ar"] code,
+html[lang="ar"] .ltr {
+  direction: ltr;
+}
+html[lang="ar"] .brand-text { text-align: start; }
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3 {
+  line-height: 1.45;
+}
+/* Phone numbers and Latin product names inside Arabic text */
+bdi, .ltr { unicode-bidi: isolate; }
+.footer-badges { margin-bottom: 2rem; }
+/* Anchored sections clear the fixed 80px header */
+section[id], [id="main"] { scroll-margin-top: 90px; }

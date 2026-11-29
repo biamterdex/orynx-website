@@ -5,37 +5,50 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Terms of Service | Orynx Robotics Oman</title>
   <meta name="description" content="Terms of Service governing web services and technical consultations for Orynx Robotics (CR #1642883).">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+  <link rel="icon" type="image/x-icon" href="/assets/favicon/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg">
 </head>
 <body>
 
-  <!-- NAVIGATION -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
   <header class="navbar">
     <div class="nav-container">
-      <a href="index.html" class="brand-logo" aria-label="Orynx Robotics Home">
-        <img src="assets/favicon/favicon.svg" alt="Orynx Robotics" class="nav-logo-img">
-        <div class="brand-text">
+      <a href="/" class="brand-logo" aria-label="Orynx Robotics">
+        <picture>
+          <source srcset="/assets/img/logo-mark-96.webp" type="image/webp">
+          <img src="/assets/img/logo-mark-96.png" alt="" width="42" height="42" class="nav-logo-img">
+        </picture>
+        <div class="brand-text" aria-hidden="true">
           <span class="brand-name">ORYNX</span>
           <span class="brand-sub">ROBOTICS</span>
         </div>
       </a>
 
-      <nav class="nav-menu">
-        <a href="index.html#services" class="nav-link">Services</a>
-        <a href="index.html#physical-ai" class="nav-link">Physical AI</a>
-        <a href="index.html#showcase" class="nav-link">R&amp;D Showcase</a>
-        <a href="index.html#consultation" class="btn-cta text-btn">Book Strategy Session</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-controls="navMenu" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main">
+        <a href="/education.html" class="nav-link">Education</a>
+        <a href="/#services" class="nav-link">Industrial</a>
+        <a href="/#physical-ai" class="nav-link">Physical AI</a>
+        <a href="/#showcase" class="nav-link">Maha Bot</a>
+        <a href="/insights/" class="nav-link">Insights</a>
+        <a href="/ar/" class="lang-switch" lang="ar" hreflang="ar">عربي</a>
+        <a href="/education.html#book" class="btn-cta">Book a demo lesson</a>
       </nav>
     </div>
   </header>
 
   <!-- CONTENT -->
-  <main class="section-padding" style="padding-top: 140px; min-height: 80vh;">
+  <main id="main" class="section-padding" style="padding-top: 140px; min-height: 80vh;">
     <div class="container">
       <div class="showcase-card" style="flex-direction: column; gap: 2rem; padding: 3rem;">
         
@@ -77,20 +90,20 @@
         </article>
 
         <div style="margin-top: 2rem;">
-          <a href="index.html" class="btn-primary" style="text-decoration: none;">&larr; Return to Main Site</a>
+          <a href="/" class="btn-primary" style="text-decoration: none;">&larr; Return to Main Site</a>
         </div>
 
       </div>
     </div>
   </main>
 
-  <!-- FOOTER -->
+  <!-- ================= FOOTER ================= -->
   <footer class="footer">
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
           <div class="brand-logo">
-            <img src="assets/favicon/favicon.svg" alt="Orynx Robotics" class="footer-logo-img">
+            <img src="/assets/img/logo-mark-96.png" alt="Orynx Robotics" width="36" height="36" class="footer-logo-img" loading="lazy">
           </div>
           <p class="footer-tagline">
             <strong>Mohamed Karim Ziadi Investment S.O.C</strong><br>
@@ -100,25 +113,48 @@
           </p>
         </div>
 
-        <div class="tech-stack-badges">
-          <span class="tech-badge">Physical AI / LeRobot</span>
-          <span class="tech-badge">ROS 2 Jazzy</span>
-          <span class="tech-badge">Teensy / micro-ROS</span>
-          <span class="tech-badge">Siemens / Yaskawa</span>
+        <div class="footer-columns">
+          <nav aria-label="Footer">
+            <h2 class="footer-heading">Explore</h2>
+            <ul class="footer-list">
+              <li><a href="/education.html">Education</a></li>
+              <li><a href="/insights/">Insights</a></li>
+              <li><a href="/#services">Industrial Automation</a></li>
+              <li><a href="/#pedigree">Engineering Pedigree</a></li>
+              <li><a href="/#architecture">Reliability Engineering</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2 class="footer-heading">Follow</h2>
+            <ul class="footer-list">
+              <li><a href="https://www.linkedin.com/company/orynx-robotics" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>LinkedIn</span></a></li>
+              <li><a href="https://www.instagram.com/orynx_robotics" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a></li>
+              <li><a href="https://www.facebook.com/profile.php?id=61596942094471" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.23 2.69.23v2.97h-1.51c-1.49 0-1.96.93-1.96 1.87v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07z"/></svg><span>Facebook</span></a></li>
+            </ul>
+          </div>
         </div>
+      </div>
+
+      <div class="tech-stack-badges footer-badges">
+        <span class="tech-badge">Physical AI / LeRobot</span>
+        <span class="tech-badge">ROS 2 Jazzy</span>
+        <span class="tech-badge">Teensy / micro-ROS</span>
+        <span class="tech-badge">Siemens / Yaskawa</span>
       </div>
 
       <div class="footer-bottom">
         <p>&copy; 2026 Orynx Robotics (orynxrobotics.com). Registered under Ministry of Commerce, Industry &amp; Investment Promotion, Oman.</p>
         <div class="footer-links">
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="terms.html">Terms of Service</a>
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="/terms.html">Terms of Service</a>
           <a href="tel:+96892436025">+968 92436025</a>
           <a href="mailto:karim.ziadi@orynxrobotics.com">Direct Email</a>
+          <a href="/#consultation">Book Session</a>
         </div>
       </div>
     </div>
   </footer>
 
+  <script src="/js/site.js" defer></script>
 </body>
 </html>
