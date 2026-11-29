@@ -119,7 +119,13 @@
   <main id="main">
     <!-- ================= HERO ================= -->
     <section class="page-hero">
-      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-video-wrapper" aria-hidden="true">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="/assets/edu-bg-still.webp">
+          <img src="/assets/edu-bg-animation.webp" alt="" class="hero-bg-video" width="640" height="360" fetchpriority="low">
+        </picture>
+        <div class="hero-video-overlay"></div>
+      </div>
       <div class="container hero-content">
         <div class="status-badge"><span class="pulse-dot" aria-hidden="true"></span> Robotics &amp; AI Education · Muscat, Oman</div>
         <h1 class="hero-title">Hands-on robotics and AI education, in Arabic and English, <span class="text-gold">built on real robots.</span></h1>

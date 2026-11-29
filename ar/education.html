@@ -120,7 +120,13 @@
   <main id="main">
     <!-- ================= HERO ================= -->
     <section class="page-hero">
-      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-video-wrapper" aria-hidden="true">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="/assets/edu-bg-still.webp">
+          <img src="/assets/edu-bg-animation.webp" alt="" class="hero-bg-video" width="640" height="360" fetchpriority="low">
+        </picture>
+        <div class="hero-video-overlay"></div>
+      </div>
       <div class="container hero-content">
         <div class="status-badge"><span class="pulse-dot" aria-hidden="true"></span> تعليم الروبوتات والذكاء الاصطناعي · مسقط، سلطنة عُمان</div>
         <h1 class="hero-title">تعليم عملي للروبوتات والذكاء الاصطناعي، بالعربية والإنجليزية، <span class="text-gold">على روبوتات حقيقية.</span></h1>

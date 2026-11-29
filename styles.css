@@ -1548,3 +1548,6 @@ section[id], [id="main"] { scroll-margin-top: 90px; }
 .links-latest .insight-title { font-size: 1.05rem; }
 .links-footer { margin-top: auto; text-align: center; font-size: 0.8rem; color: var(--text-muted); }
 .links-footer a { text-decoration: underline; }
+
+/* Education hero: animated logo background (animated WebP, still frame for reduced motion) */
+.hero-video-wrapper picture { display: block; width: 100%; height: 100%; }
