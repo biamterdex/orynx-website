@@ -91,6 +91,7 @@
       box.textContent = '';
       box.appendChild(card(articles[0], lang, box.getAttribute('data-read'), 'div'));
       box.hidden = false;
+      if (box.parentElement && box.parentElement.classList.contains('links-latest')) box.parentElement.hidden = false;
     }).catch(function () { /* keep the block hidden */ });
   });
 })();
