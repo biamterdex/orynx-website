@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "language": "en",
+  "articles": [
+    {
+      "slug": "sample-what-is-the-so-101-robot-arm",
+      "title": "What is the SO-101 robot arm?",
+      "description": "A short introduction to the SO-101, an open-source robot arm used with Hugging Face LeRobot to teach robots new tasks by demonstration.",
+      "published": "2026-11-29T09:00:00+04:00",
+      "modified": "2026-11-29T09:00:00+04:00",
+      "path": "/insights/sample-what-is-the-so-101-robot-arm.html",
+      "image": "/assets/cards/2026/11/sample-what-is-the-so-101-robot-arm.en.jpg",
+      "image_alt": "Orynx Robotics card with the title: What is the SO-101 robot arm?",
+      "sample": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "language": "ar",
+  "articles": [
+    {
+      "slug": "sample-what-is-the-so-101-robot-arm",
+      "title": "ما هي الذراع الروبوتية SO-101؟",
+      "description": "مقدمة قصيرة عن SO-101، وهي ذراع روبوتية مفتوحة المصدر تُستخدم مع Hugging Face LeRobot لتعليم الروبوتات مهام جديدة من خلال العرض العملي.",
+      "published": "2026-11-29T09:00:00+04:00",
+      "modified": "2026-11-29T09:00:00+04:00",
+      "path": "/ar/insights/sample-what-is-the-so-101-robot-arm.html",
+      "image": "/assets/cards/2026/11/sample-what-is-the-so-101-robot-arm.ar.jpg",
+      "image_alt": "بطاقة Orynx Robotics بعنوان: ما هي الذراع الروبوتية SO-101؟",
+      "sample": true
+    }
+  ]
+}
