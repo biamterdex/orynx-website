@@ -35,7 +35,7 @@
   </url>
   <url>
     <loc>https://orynxrobotics.com/insights/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://orynxrobotics.com/insights/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://orynxrobotics.com/ar/insights/"/>
@@ -43,7 +43,7 @@
   </url>
   <url>
     <loc>https://orynxrobotics.com/ar/insights/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://orynxrobotics.com/insights/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://orynxrobotics.com/ar/insights/"/>
@@ -60,4 +60,18 @@
     <priority>0.3</priority>
   </url>
   <!-- Articles: the content engine inserts two url entries per article at the end of this file (docs/CONTENT_CONTRACT.md, section 8) -->
+  <url>
+    <loc>https://orynxrobotics.com/insights/2026-12-06-physical-ai-digest.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://orynxrobotics.com/insights/2026-12-06-physical-ai-digest.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://orynxrobotics.com/ar/insights/2026-12-06-physical-ai-digest.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://orynxrobotics.com/insights/2026-12-06-physical-ai-digest.html"/>
+  </url>
+  <url>
+    <loc>https://orynxrobotics.com/ar/insights/2026-12-06-physical-ai-digest.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://orynxrobotics.com/insights/2026-12-06-physical-ai-digest.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://orynxrobotics.com/ar/insights/2026-12-06-physical-ai-digest.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://orynxrobotics.com/insights/2026-12-06-physical-ai-digest.html"/>
+  </url>
 </urlset>

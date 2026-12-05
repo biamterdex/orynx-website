@@ -1,5 +1,16 @@
 {
   "version": 1,
   "language": "en",
-  "articles": []
+  "articles": [
+    {
+      "slug": "2026-12-06-physical-ai-digest",
+      "title": "Robots Learning from Video and Language: This Week's Research",
+      "description": "Six new papers show robots learning from video and language, and what that could mean for schools, students and industry in the Gulf.",
+      "published": "2026-12-06T01:06:45+04:00",
+      "modified": "2026-12-06T01:06:45+04:00",
+      "path": "/insights/2026-12-06-physical-ai-digest.html",
+      "image": "/assets/cards/2026/12/2026-12-06-physical-ai-digest.en.jpg",
+      "image_alt": "This week in physical AI: Five papers on robots learning from video and language"
+    }
+  ]
 }
