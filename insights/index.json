@@ -3,6 +3,16 @@
   "language": "en",
   "articles": [
     {
+      "slug": "2026-12-15-what-is-physical-ai",
+      "title": "Physical AI: What Changes When Software Gets a Body",
+      "description": "A plain explanation of physical AI, how it differs from screen-based AI, and one free way for families and teachers to learn about it.",
+      "published": "2026-12-14T15:04:59+04:00",
+      "modified": "2026-12-14T15:04:59+04:00",
+      "path": "/insights/2026-12-15-what-is-physical-ai.html",
+      "image": "/assets/cards/2026/12/2026-12-15-what-is-physical-ai.en.jpg",
+      "image_alt": "What happens when AI gets a body?: Physical AI senses the world around it and acts in it, beyond the screen."
+    },
+    {
       "slug": "2026-12-06-physical-ai-digest",
       "title": "Robots Learning from Video and Language: This Week's Research",
       "description": "Six new papers show robots learning from video and language, and what that could mean for schools, students and industry in the Gulf.",
