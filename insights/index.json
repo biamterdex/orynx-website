@@ -3,6 +3,16 @@
   "language": "en",
   "articles": [
     {
+      "slug": "2026-12-20-physical-ai-digest",
+      "title": "Robots that play, deliver and work: this week's digest",
+      "description": "A humanoid plays table tennis, robots enter factories, Spot tests deliveries, and soft robots get glowing skin: this week in robotics.",
+      "published": "2026-12-19T13:16:25+04:00",
+      "modified": "2026-12-19T13:16:25+04:00",
+      "path": "/insights/2026-12-20-physical-ai-digest.html",
+      "image": "/assets/cards/2026/12/2026-12-20-physical-ai-digest.en.jpg",
+      "image_alt": "This week in physical AI: Robots that play, deliver and work in factories"
+    },
+    {
       "slug": "2026-12-15-what-is-physical-ai",
       "title": "Physical AI: What Changes When Software Gets a Body",
       "description": "A plain explanation of physical AI, how it differs from screen-based AI, and one free way for families and teachers to learn about it.",
