@@ -3,6 +3,16 @@
   "language": "en",
   "articles": [
     {
+      "slug": "2027-01-03-physical-ai-digest",
+      "title": "Robots in 2026: Big Funding, and a Race for Reliability",
+      "description": "Robotics funding passed $60 billion, XPeng bets on humanoids, and Anyware explains why demos struggle to become dependable factory work.",
+      "published": "2027-01-02T13:17:49+04:00",
+      "modified": "2027-01-02T13:17:49+04:00",
+      "path": "/insights/2027-01-03-physical-ai-digest.html",
+      "image": "/assets/cards/2027/01/2027-01-03-physical-ai-digest.en.jpg",
+      "image_alt": "This week in physical AI: Over $60B in funding, and the race to make robots reliable"
+    },
+    {
       "slug": "2026-12-29-age-and-ai-tools",
       "title": "AI chatbots in class: what age, and what rules?",
       "description": "UNESCO suggests considering an age limit of 13 for AI in class. Here is what UNESCO and UNICEF ask for, in plain words.",
